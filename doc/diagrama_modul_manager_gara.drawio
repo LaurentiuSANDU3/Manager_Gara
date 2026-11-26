@@ -1,0 +1,22 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="JYy0uG9ldOcuf7OZuQa5">
+    <mxGraphModel dx="982" dy="584" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="eP63RFGtsMZuo-JejlN3-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Manager gara&lt;/b&gt;&lt;div&gt;manaer_gara_dut&lt;/div&gt;&lt;div&gt;Fsm,registre.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="210" width="210" x="320" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="eP63RFGtsMZuo-JejlN3-3" parent="1" style="shape=doubleArrow;whiteSpace=wrap;html=1;" value="&lt;b&gt;Interfata trenuri&lt;/b&gt;&lt;div&gt;cereri, semafoare&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="190" x="130" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="eP63RFGtsMZuo-JejlN3-4" parent="1" style="shape=doubleArrow;whiteSpace=wrap;html=1;" value="&lt;b&gt;Interfata parasire gara&lt;/b&gt;&lt;div&gt;valid / ready&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="190" x="530" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="eP63RFGtsMZuo-JejlN3-5" parent="1" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;" value="&lt;b&gt;Interfata&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;b&gt;APB&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Configurare&lt;/div&gt;&lt;div&gt;registre&lt;/div&gt;" vertex="1">
+          <mxGeometry height="115" width="250" x="300" y="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -41,7 +41,7 @@ localparam [4-1:0] ADR_CMD_CERERE       = 4'h4;
 localparam [4-1:0] ADR_DURATA_VAGON_A   = 4'h5;
 localparam [4-1:0] ADR_DURATA_VAGON_B   = 4'h6;
 localparam [4-1:0] ADR_DURATA_VAGON_C   = 4'h7;
-localparam [4-1:0] ADR_CMD_CERERE_VAGON = 4'h8;   // NOU: adresa pentru cmd_cerere_vagon
+localparam [4-1:0] ADR_CMD_CERERE_VAGON = 4'h8;   // adresa pentru cmd_cerere_vagon
 
 // codurile tipurilor de incarcatura (COD_INCARCATURA, 3 biti)
 localparam [3-1:0] COD_A_MINEREURI      = 3'd0;  // merge pe calea 0
@@ -62,7 +62,7 @@ reg [8-1:0] durata_vagon_C;    // RW
 // ---------------- protocol APB ----------------
 wire apb_access = psel & penable;
 assign pready  = 1'b1;
-assign pslverr = 1'b0;   // NOU: pslverr nu era driveuit deloc
+assign pslverr = 1'b0;   //  pslverr nu era driveuit deloc
 
 // citire: prdata se incarca in prima faza (setup), deci e valid in a doua faza (access)
 always @(posedge pclk or negedge presetn) begin   
@@ -87,7 +87,7 @@ end
 // scriere: se face in faza access (psel & penable)
 always @(posedge pclk or negedge presetn) begin
     if (~presetn) begin
-        cmd_cerere       <= 8'b0;   // MODIFICAT: era 9'b0
+        cmd_cerere       <= 8'b0;   //  era 9'b0
         cmd_cerere_vagon <= 8'b0;   // NOU
         durata_vagon_A   <= 8'b0;
         durata_vagon_B   <= 8'b0;
